@@ -8,6 +8,7 @@ A desktop application for managing driving license services and applications.
 * .NET Framework
 * Windows Forms
 * SQL Server
+* 3-Tier Architecture
 
 ## Features
 
